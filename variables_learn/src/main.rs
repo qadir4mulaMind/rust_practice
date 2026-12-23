@@ -7,13 +7,8 @@ fn main() {
     const  UI: u8 = 3;
     println!("{}", UI);
 
-    let x = match random_number().checked_add(56){
-        Some(num) => num, 
-        None => {
-            println!("Can not add!");
-            return;
-        }
-    };
+    let(x, y): (u8, bool) = random_number().overflowing_add(56);
+    println!("The value of x is: {}, and  value of y is :{}", x, y);
 
 }
 
