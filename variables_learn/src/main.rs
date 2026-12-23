@@ -7,8 +7,13 @@ fn main() {
     const  UI: u8 = 3;
     println!("{}", UI);
 
-    let x = random_number().wrapping_add(56);
-    println!("The value is: {x}");
+    let x = match random_number().checked_add(56){
+        Some(num) => num, 
+        None => {
+            println!("Can not add!");
+            return;
+        }
+    };
 
 }
 
