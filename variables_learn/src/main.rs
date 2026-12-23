@@ -1,24 +1,22 @@
-
 fn main() {
     let y = true;
-    let x = if  y {10} else {20};
+    let x = if y { 10 } else { 20 };
 
     println!("{}", x);
 
     let mut a = 0;
 
-    loop {
+    let result = 'inner_loop: loop {
         println!("Hello buddy!");
-
-        if a == 5{
-            continue;
+        loop {
+            if a == 20 {
+                break 'inner_loop 40;
+            }
+            a = a + 1;
+            break; 
         }
-        
-        if a == 10{
-            break;
-        }
-        a = a + 1;
-    } 
+    };
 
+    println!("{}", result);
     println!("End of loop.");
 }
