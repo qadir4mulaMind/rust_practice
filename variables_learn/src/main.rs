@@ -7,7 +7,7 @@ fn main() {
     const  UI: u8 = 3;
     println!("{}", UI);
 
-    let x = random_number() + 56;
+    let x = random_number().wrapping_add(56);
     println!("The value is: {x}");
 
 }
