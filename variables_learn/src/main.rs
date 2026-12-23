@@ -1,7 +1,8 @@
-fn main() {
-    let  t = ("qadir", 45, 3.5);
-    let (x, y, z) = t;
-    println!("{x}, {}, {}",y, z);
 
-    println!("{}, {}, {}",t.0, t.1, t.2);
+fn main() {
+    let a = [1, 2, 3, 4];
+    let b = [10; 6];
+
+    println!("{}", a[0]);
+    println!("{}", b[0]);
 }
