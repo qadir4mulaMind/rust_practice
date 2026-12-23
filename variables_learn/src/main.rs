@@ -9,6 +9,11 @@ fn main() {
 
     loop {
         println!("Hello buddy!");
+
+        if a == 5{
+            continue;
+        }
+        
         if a == 10{
             break;
         }
