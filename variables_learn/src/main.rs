@@ -1,8 +1,16 @@
 
 fn main() {
-    let a = [1, 2, 3, 4];
-    let b = [10; 6];
+    println!("{}", add(5, 6));
+    println!("{}", is_even(7));
+}
 
-    println!("{}", a[0]);
-    println!("{}", b[0]);
+fn add(x: u8, y: u8) -> u8{
+    x + y
+}
+
+fn is_even(x: u32) -> bool{
+    if x % 2 == 0{
+        return true;
+    }
+    false
 }
