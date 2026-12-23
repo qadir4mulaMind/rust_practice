@@ -1,8 +1,10 @@
 fn main() {
-    let s1 = String::from("Hello");
-    println!("{}", size(&s1))
+    let mut s1 = String::from("Hello");
+    modif(&mut s1);
+
+    println!("{s1}");
 }
 
-fn size(s: &String) -> usize{
-    s.len()
+fn modif(s: &mut String){
+    s.push_str("World");
 }
