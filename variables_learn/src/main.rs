@@ -1,16 +1,19 @@
 
 fn main() {
-    println!("{}", add(5, 6));
-    println!("{}", is_even(7));
-}
+    let y = true;
+    let x = if  y {10} else {20};
 
-fn add(x: u8, y: u8) -> u8{
-    x + y
-}
+    println!("{}", x);
 
-fn is_even(x: u32) -> bool{
-    if x % 2 == 0{
-        return true;
-    }
-    false
+    let mut a = 0;
+
+    loop {
+        println!("Hello buddy!");
+        if a == 10{
+            break;
+        }
+        a = a + 1;
+    } 
+
+    println!("End of loop.");
 }
