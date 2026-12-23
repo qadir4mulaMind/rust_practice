@@ -1,9 +1,8 @@
 fn main() {
-    let s = "qadir";
-    println!("{s}");
+    let s1 = String::from("Hello");
+    println!("{}", size(&s1))
+}
 
-    let mut s = String::from("Hello");
-    println!("{s}");
-    s.push_str(" world");
-    println!("{s}");
+fn size(s: &String) -> usize{
+    s.len()
 }
