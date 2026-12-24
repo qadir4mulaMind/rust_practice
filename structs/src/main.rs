@@ -4,25 +4,21 @@ struct Rectangle {
     height: u32,
 }
 
-fn main() {
-    dbg!(calculate_area(Rectangle {
-        width: 30,
-        height: 40
-    }));
-    
-    println!(
-        "This Area of {:?} is: {}.",
-        Rectangle {
-            width: 30,
-            height: 40
-        },
-        calculate_area(Rectangle {
-            width: 30,
-            height: 40
-        })
-    );
+impl Rectangle {
+    fn calculate_area(&self) -> u32 {
+        self.width * self.height
+    }
 }
 
-fn calculate_area(rect: Rectangle) -> u32 {
-    rect.width * rect.height
+fn main() {
+    let rect = Rectangle {
+        height: 30,
+        width: 40,
+    };
+
+    println!(
+        "The Area of Rectangle {:?} is: {}",
+        rect,
+        rect.calculate_area()
+    );
 }
