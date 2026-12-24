@@ -33,9 +33,9 @@ struct User{
 
 fn build_user(username: String, email: String, signin_count: u64, active: bool) -> User{
      User{
-        username: username,
-        email:email,
-        active:active,
-        signin_count: signin_count
+        username,
+        email,
+        active,
+        signin_count
      }
 }
