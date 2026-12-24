@@ -5,6 +5,11 @@ struct Rectangle {
 }
 
 fn main() {
+    dbg!(calculate_area(Rectangle {
+        width: 30,
+        height: 40
+    }));
+    
     println!(
         "This Area of {:?} is: {}.",
         Rectangle {
