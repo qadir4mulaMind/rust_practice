@@ -1,32 +1,19 @@
 fn main() {
-    let _user1 = User{
-        username: String::from("qadir321"),
-        email: String::from("qadir@gmail.com"),
-        signin_count: 6,
-        active:false
-    };
-
-    let _user2 = User{
-        email: String::from("another@gmail.com"),
-        .._user1
-    };
-
-    println!("{}, {}", _user2.username, _user2.email);
-    println!("{}", _user1.email);
+    let red = (100, 0, 0);
+    set_bg_color(red);
+    move_point((30, 40, 50));
 }
 
-struct User{
-    active: bool, 
-    username: String, 
-    email: String,
-    signin_count: u64,
+fn set_bg_color(color: (u8, u8, u8)) {
+    println!(
+        "Setting background color R={}, G={}, B={}",
+        color.0, color.1, color.2
+    )
 }
 
-fn build_user(username: String, email: String, signin_count: u64, active: bool) -> User{
-     User{
-        username,
-        email,
-        active,
-        signin_count
-     }
+fn move_point(point: (u8, u8, u8)) {
+    println!(
+        "The curser moves x:{}, y:{}, z:{}",
+        point.0, point.1, point.2
+    )
 }
