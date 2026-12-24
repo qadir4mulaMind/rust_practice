@@ -1,0 +1,24 @@
+fn main() {
+    let _user1 = User{
+        email: String::from("qadir@gmail.com"),
+        username: String::from("qadir0210"),
+        active: true,
+        signin_count: 0,
+    };
+
+    let _user2 = User{
+        email: String::from("ali@gmail.com"),
+        username: String::from("ali0210"),
+        active: false,
+        signin_count: 2,
+    };
+
+    println!("The name of user is: {}.", _user1.username);
+}
+
+struct User{
+    active: bool, 
+    username: String, 
+    email: String,
+    signin_count: u64,
+}
