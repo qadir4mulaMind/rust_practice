@@ -1,10 +1,16 @@
+#[derive(Debug)]
 struct Rectangle {
     width: u32,
     height: u32,
 }
+
 fn main() {
     println!(
-        "This Area is: {}.",
+        "This Area of {:?} is: {}.",
+        Rectangle {
+            width: 30,
+            height: 40
+        },
         calculate_area(Rectangle {
             width: 30,
             height: 40
