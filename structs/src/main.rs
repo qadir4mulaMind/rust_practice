@@ -6,7 +6,7 @@ fn main() {
         signin_count: 0,
     };
 
-    let _user2 = User{
+    let mut _user2 = User{
         email: String::from("ali@gmail.com"),
         username: String::from("ali0210"),
         active: false,
@@ -14,6 +14,8 @@ fn main() {
     };
 
     println!("The name of user is: {}.", _user1.username);
+    _user2.signin_count = 9;
+    println!("The signin_count is: {}.", _user2.signin_count);
 }
 
 struct User{
