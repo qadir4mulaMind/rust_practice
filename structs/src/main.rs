@@ -1,27 +1,18 @@
 fn main() {
     let _user1 = User{
+        username: String::from("qadir321"),
         email: String::from("qadir@gmail.com"),
-        username: String::from("qadir0210"),
-        active: true,
-        signin_count: 0,
+        signin_count: 6,
+        active:false
     };
 
-    let mut _user2 = User{
-        email: String::from("ali@gmail.com"),
-        username: String::from("ali0210"),
-        active: false,
-        signin_count: 2,
+    let _user2 = User{
+        email: String::from("another@gmail.com"),
+        .._user1
     };
 
-    println!("The name of user is: {}.", _user1.username);
-    _user2.signin_count = 9;
-    println!("The signin_count is: {}.", _user2.signin_count);
-    let s1 = _user2.username;
-    _user2.username = String::from("This is after move.");
-
-    println!("string is {}", _user2.username);
-
-    let _user3 = build_user(String::from("abdul321"), String::from("abdul@gmail.com"), 5, false);
+    println!("{}, {}", _user2.username, _user2.email);
+    println!("{}", _user1.email);
 }
 
 struct User{
