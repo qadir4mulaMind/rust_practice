@@ -1,16 +1,17 @@
-fn find_word(s: &str) -> usize {
-    let bytes = s.as_bytes();
+pub fn run() {
+    let s = String::from("Hello World!");
+    let res = find_first_word(&s);
+    println!("For string {s}. The result is: {res}");
+}
 
-    for (i, &item) in bytes.iter().enumerate() {
+fn find_first_word(input: &String) -> &str {
+    let s = input.as_bytes();
+
+    for (i, &item) in s.iter().enumerate() {
         if item == b' ' {
-            return i;
+            return &input[..i];
         }
     }
 
-    s.len()
-}
-
-pub fn run() {
-    let index = find_word("Hello world");
-    println!("Result: {}", index); // Prints 5
+    &input[..]
 }
