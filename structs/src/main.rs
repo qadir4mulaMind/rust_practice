@@ -5,20 +5,31 @@ struct Rectangle {
 }
 
 impl Rectangle {
-    fn calculate_area(&self) -> u32 {
-        self.width * self.height
+    fn can_hold(&self, other: &Rectangle) -> bool {
+        self.width >= other.width && self.height >= other.height
+    }
+
+    fn sqaure(side: u32) -> Self {
+        Self {
+            width: side,
+            height: side,
+        }
     }
 }
-
 fn main() {
-    let rect = Rectangle {
+    let rect1 = Rectangle {
         height: 30,
         width: 40,
     };
 
-    println!(
-        "The Area of Rectangle {:?} is: {}",
-        rect,
-        rect.calculate_area()
-    );
+    let rect2 = Rectangle {
+        height: 99,
+        width: 40,
+    };
+
+    let sq = Rectangle::sqaure(5);
+
+    println!("{:?}", sq);
+
+    println!("Can rect 1 hold rect 2: {}", rect2.can_hold(&rect1));
 }
