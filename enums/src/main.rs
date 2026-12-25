@@ -1,14 +1,7 @@
 fn main() {
-    let google_address = IpAddress {
-        address: String::from("1.2.3.4"),
-        kind: IPAddressKind::V4,
-    };
+    let google_address = IpAddress::new(String::from("1.2.3.4"));
 
-    let backup_address = IpAddress {
-        address: String::from("1.2.3.4"),
-        kind: IPAddressKind::V6,
-    };
-
+    let backup_address = IpAddress::new(String::from("1.2.3.4"));
     route(google_address);
     route(backup_address);
 }
@@ -27,4 +20,13 @@ enum IPAddressKind {
 struct IpAddress {
     address: String,
     kind: IPAddressKind,
+}
+
+impl IpAddress {
+    fn new(address: String) -> Self {
+        Self {
+            address,
+            kind: IPAddressKind::V4,
+        }
+    }
 }
