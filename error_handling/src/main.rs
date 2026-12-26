@@ -1,17 +1,10 @@
-fn main() {
-    let r = match divide(4, 0) {
-        Ok(num) => num,
-        Err(err) => {
-            println!("Err {}", err);
-            -1
-        }
-    };
-    println!("{}", r);
-}
+use std::fs::File;
 
-fn divide(x: i32, y: i32) -> Result<i32, String> {
-    if y == 0 {
-        return Err(String::from("Division is not possible."));
-    }
-    Ok(x / y)
+fn main(){
+    let file1 = File::open("hello.txt");
+
+    let res = match file1 {
+        Ok(file) => file,
+        Err(error) => panic!("Problem opening the file: {error:?}"),
+    };
 }
