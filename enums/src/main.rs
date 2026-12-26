@@ -1,23 +1,23 @@
 #[derive(Debug)]
-struct IpV4Address(u8, u8, u8, u8);
 
-#[derive(Debug)]
-struct IpV6Address(String);
-
-#[derive(Debug)]
-enum IPAddressKind {
-    V4(IpV4Address),
-    V6(IpV6Address),
+enum messege{
+    Quit,
+    Move{x: i32, y: i32},
+    Write(String),
+    ChangeColor(i32, i32, i32)
 }
 
-fn main() {
-    let home = IPAddressKind::V4(IpV4Address(1, 2, 3, 4));
-    route(home);
+struct QuitMessege;
 
-    let loopback = IPAddressKind::V6(IpV6Address(String::from("1.2.3.4.5.6")));
-    route(loopback);
+struct MoveMessege{
+    x: i32, 
+    y: i32
 }
 
-fn route(ip: IPAddressKind) {
-    println!("Routing the request to IP {:?}", ip);
+struct WriteMessege(String);
+
+struct ChangeColorMessege(i32, i32, i32);
+
+fn main(){
+
 }
