@@ -26,9 +26,10 @@ mod back_of_house {
         }
     }
 }
+use back_of_house::Breakfast;
 
 fn eat_at_restaurant() {
-    let mut breakfast = back_of_house::Breakfast::summer("Wheat");
+    let mut breakfast = Breakfast::summer("Wheat");
     breakfast.toast = String::from("rice");
     println!("I'd like {} toast please", breakfast.toast);
 }
