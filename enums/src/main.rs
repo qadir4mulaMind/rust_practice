@@ -1,10 +1,19 @@
-enum File{}
+#[derive(Debug)]
+enum File {}
 
-struct Messege{
+#[derive(Debug)]
+struct Message {
     data: String,
-    file: File
+    file: Option<File>,
 }
-
 fn main() {
-    let op = Option::Some(1);
+    let msg = Message {
+        data: String::from("Hello"),
+        file: None, // File nahi hai, phir bhi valid hai
+    };
+
+    let op = Some(1);
+    println!("{:?}", msg);
+
+    println!("{:?}", op);
 }
