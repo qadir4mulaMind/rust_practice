@@ -1,6 +1,7 @@
-use auth_service::{Credentials, authenticate};
+use auth_service::auth_utils::models::Credentials;
+use auth_service::authenticate;
 fn main() {
-    let cred = Credentials{
+    let cred = Credentials {
         username: String::from("qadirdevops"),
         password: String::from("admin123"),
     };
