@@ -29,12 +29,6 @@ mod back_of_house {
     }
 }
 
-use back_of_house::Breakfast;
-
-mod sample{
-    fn eat_at_restaurant() {
-    let breakfast = Breakfast::summer("Wheat");
-    println!("I'd like {} toast please", breakfast.toast);
+fn eat_at_restaurant() {
+    let breakfast = back_of_house::Breakfast::summer("Wheat");
 }
-
-
