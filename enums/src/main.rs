@@ -1,8 +1,8 @@
 fn main() {
-    let op = Some(1);
+    let op: Option<i32> = None;
     let x = 2;
 
-    let sum = x + op.unwrap();
+    let sum = x + op.unwrap_or(0);
 
     println!("Some is: {sum}");
 }
