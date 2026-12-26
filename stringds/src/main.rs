@@ -1,7 +1,9 @@
-fn main() {
-    let mut str1 = String::from("Abdul");
-    str1.push_str(" Qadir");
-    str1.push('.');
+use unicode_segmentation::UnicodeSegmentation;
 
-    println!("My name is : {}", str1);
+fn main() {
+    let hello = String::from("नमस्ते");
+
+    for e in hello.graphemes(true) {
+        println!("{e}");
+    }
 }
