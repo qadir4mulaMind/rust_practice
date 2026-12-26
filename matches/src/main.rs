@@ -42,4 +42,12 @@ fn main() {
     println!("The value is: {}", value_in_cent(coin));
 
     println!("Add result: {}", add(20, Some(90)));
+    println!();
+
+    let dice_roll = 3;
+    match dice_roll {
+        3 => println!("You got a fancy Hat."),
+        6 => println!("You fancy heat is removed!"),
+        other => println!("Move {dice_roll} steps."),
+    }
 }
