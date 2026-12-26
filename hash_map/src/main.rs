@@ -11,4 +11,12 @@ fn main() {
     for (key, value) in &scores{
         println!("{}: {}", key, value);
     }
+
+    println!();
+
+    scores.insert(String::from("Blue"), 111);
+
+    for (key, value) in &scores{
+        println!("{}: {}", key, value);
+    }
 }
