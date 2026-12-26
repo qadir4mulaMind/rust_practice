@@ -40,3 +40,5 @@ pub fn authenticate(cred: auth_utils::models::Credentials) {
         auth_utils::login(cred);
     }
 }
+
+pub mod util;
