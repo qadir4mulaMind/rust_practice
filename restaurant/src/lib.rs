@@ -1,3 +1,5 @@
+use std::ops::ControlFlow::Break;
+
 mod front_of_house {
     pub mod hosting {
         pub fn add_to_wishlist() {}
@@ -28,6 +30,8 @@ mod back_of_house {
 }
 
 fn eat_at_restaurant() {
-    crate::front_of_house::hosting::add_to_wishlist();
-    front_of_house::hosting::add_to_wishlist();
+    let breakfast = back_of_house::Breakfast{
+        toast: String::from("Wheat"),
+        
+    }
 }
