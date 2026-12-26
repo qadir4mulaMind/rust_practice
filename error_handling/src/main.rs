@@ -1,5 +1,11 @@
 fn main() {
-    let r = divide(4, 0).unwrap();
+    let r = match divide(4, 0) {
+        Ok(num) => num,
+        Err(err) => {
+            println!("Err {}", err);
+            -1
+        }
+    };
     println!("{}", r);
 }
 
