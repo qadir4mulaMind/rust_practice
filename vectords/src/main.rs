@@ -1,46 +1,22 @@
+#[derive(Debug)]
+enum SpreadSheetCell {
+    Int(i32),
+    Float(f64),
+    Text(String),
+}
+
 fn main() {
-    let mut vect = Vec::new();
-    vect.push(1);
-    vect.push(2);
-    vect.push(3);
-    vect.push(4);
+    let cells: Vec<SpreadSheetCell> = vec![
+        SpreadSheetCell::Int(42),
+        SpreadSheetCell::Float(3.14),
+        SpreadSheetCell::Text(String::from("Hello")),
+    ];
 
-    println!("{:?}", vect);
-
-    let vec2 = vec![1, 2, 57, 66];
-
-    println!("{:?}", vec2);
-
-    let third_value = vec2[2];
-
-    println!("value is: {}", third_value);
-
-    println!("the value is {}", vec2.get(40).unwrap_or(&-1));
-
-    let value = match vec2.get(40) {
-        Some(value) => value,
-        None => {
-            println!("Index out of bound!");
-            &-1
+    for cell in &cells {
+        match cell {
+            SpreadSheetCell::Int(i) => println!("Int: {i}"),
+            SpreadSheetCell::Float(f) => println!("Float: {f}"),
+            SpreadSheetCell::Text(s) => println!("Text: {s}"),
         }
-    };
-
-    println!("{value}");
-
-    println!("Traversing to vector.");
-
-    for i in &vec2 {
-        println!("{i}");
-    }
-
-    let mut v3 = vec![1, 2, 3, 4, 5, 6];
-    for i in &mut v3 {
-        *i += 50;
-    }
-
-    println!("After mutating");
-
-    for i in &v3 {
-        println!("{i}");
     }
 }
