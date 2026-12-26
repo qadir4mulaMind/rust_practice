@@ -1,22 +1,14 @@
-use std::collections::{HashMap, hash_map};
+use std::collections::HashMap;
+
 fn main() {
-    let mut scores = HashMap::new();
-    scores.insert(String::from("Blue"), 10);
-    scores.insert(String::from("Yellow"), 8);
-    scores.insert(String::from("green"), 15);
+    let text = "hello world wonderful world";
 
-    println!("{:?}", scores);
-    println!("{}", scores.get(&String::from("Blue")).unwrap_or(&0));
+    let mut map = HashMap::new();
 
-    for (key, value) in &scores{
-        println!("{}: {}", key, value);
+    for word in text.split_whitespace() {
+        let count = map.entry(word).or_insert(0);
+        *count += 1;
     }
 
-    println!();
-
-    scores.insert(String::from("Blue"), 111);
-
-    for (key, value) in &scores{
-        println!("{}: {}", key, value);
-    }
+    println!("{map:?}");
 }
