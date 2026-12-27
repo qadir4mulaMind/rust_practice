@@ -9,7 +9,7 @@ fn main() {
     println!("Longest String is {result}");
 }
 
-fn longest(x: &str, y: &str) -> &str {
+fn longest<'a>(x: &'a str, y: &'a str) -> &'a str {
     if x.len() > y.len() {
         return x;
     }
