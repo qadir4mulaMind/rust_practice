@@ -1,5 +1,7 @@
 trait Summery {
-    fn summarize(&self) -> String;
+    fn summarize(&self) -> String{
+        format!("Read mode...")
+    }
 }
 
 impl Summery for Tweet {
