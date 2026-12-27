@@ -1,30 +1,13 @@
-struct User {
-    email: String,
+#[derive(Debug)]
+struct Point<T> {
+    x: T,
+    y: T,
 }
 
 fn main() {
-    let _user = vec![
-        User {
-            email: String::from("qadir@gmail.com"),
-        },
-        User {
-            email: String::from("ali@gmail.com"),
-        },
-    ];
+    let point_a = Point { x: 20, y: 30 };
+    println!("{:?}", point_a);
 
-    let list1 = vec![1, 3, 2, 6, 0, 9, 66, 12, 21];
-    println!("The largest number is: {}.", largest(&list1));
-
-    let list2 = vec![1.2, 3.4, 5.1, 99.4, 2.0];
-    println!("The largest number is: {}.", largest(&list2));
-}
-
-fn largest<T: std::cmp::PartialOrd>(list: &[T]) -> &T {
-    let mut ans = &list[0];
-    for item in list {
-        if item > ans {
-            ans = item;
-        }
-    }
-    ans
+    let point_b = Point { x: 10.4, y: 12.9 };
+    println!("{:?}", point_b);
 }
