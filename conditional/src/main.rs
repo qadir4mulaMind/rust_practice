@@ -1,11 +1,4 @@
-mod ifelse;
-mod pattern;
-mod ternary;
-mod variants;
-
+mod whileloop;
 fn main() {
-    variants::run();
-    ifelse::run();
-    ternary::run();
-    pattern::run();
+    whileloop::run();
 }
