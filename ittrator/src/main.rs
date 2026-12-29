@@ -1,4 +1,4 @@
-mod convert_vector_to_iterator;
+mod three_ways_to_iterate;
 fn main() {
-    convert_vector_to_iterator::run();
+    three_ways_to_iterate::run();
 }

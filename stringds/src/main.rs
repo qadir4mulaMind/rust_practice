@@ -1,9 +1,4 @@
-use unicode_segmentation::UnicodeSegmentation;
-
+mod first_word;
 fn main() {
-    let hello = String::from("नमस्ते");
-
-    for e in hello.graphemes(true) {
-        println!("{e}");
-    }
+    first_word::run();
 }
